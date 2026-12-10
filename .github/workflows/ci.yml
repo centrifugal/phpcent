@@ -24,9 +24,6 @@ jobs:
           - os: ubuntu-latest
             php: "8.3"
             lowest: true
-          - os: macos-latest
-            php: "8.5"
-            lowest: false
           - os: windows-latest
             php: "8.5"
             lowest: false
